@@ -10,7 +10,7 @@ const projects: IProjectItem[] = [
     repoType: RepoType.Public,
     projectType: ProjectType.Personal,
     githubUrl: "https://github.com/lavanya-usf/My-Portfolio-Site",
-    url: "https://github.com/nixrajput/social-media-app-flutter/releases",
+    url: "https://lavanya-chilakalapudi-portfolio.vercel.app/",
     tags: ["Next Js", "React Js", "Typescript", "Tailwind CSS", "Vercel"],
   },
   {
