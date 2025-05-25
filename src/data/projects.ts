@@ -9,7 +9,7 @@ const projects: IProjectItem[] = [
     icon: "/skills/nextjs.png",
     repoType: RepoType.Public,
     projectType: ProjectType.Personal,
-    githubUrl: "https://github.com/nixrajput/social-media-app-flutter",
+    githubUrl: "https://github.com/lavanya-usf/My-Portfolio-Site",
     url: "https://github.com/nixrajput/social-media-app-flutter/releases",
     tags: ["Next Js", "React Js", "Typescript", "Tailwind CSS", "Vercel"],
   },
