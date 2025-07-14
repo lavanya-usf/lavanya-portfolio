@@ -8,8 +8,8 @@ class Strings {
   static linkedInUsername = "Lavanya Chilakalapudi";
 
   static email = "Email";
-  static primaryEmailLink = "lavanyach432@gmail.com";
-  static primaryEmail = "lavanyach432@gmail.com";
+  static primaryEmailLink = "lavanya.c@careersmails.com";
+  static primaryEmail = "lavanya.c@careersmails.com";
 
   static fullName = "Lavanya Chilakalapudi";
   static shortName = "Lavanya";

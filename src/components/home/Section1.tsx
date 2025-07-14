@@ -7,6 +7,7 @@ import ResponsiveBox from "@/components/core/ResponsiveBox";
 import Row from "@/components/core/Row";
 import { FlipWords } from "@/components/common/FlipWords";
 import socialLinks from "@/data/socialLinks";
+import { faDownload } from "@fortawesome/free-solid-svg-icons";
 
 const HomeSection1 = ({ id }: Readonly<{ id: string }>) => {
   return (
@@ -37,8 +38,8 @@ const HomeSection1 = ({ id }: Readonly<{ id: string }>) => {
             />
           </div>
 
-          <p className="mt-2 text-sm/normal md:text-base/normal dark:text-[var(--textColorLight)] text-[var(--textColorLight)] text-center">
-            A frontend finesse fitness girl with full stack problem-solving
+          <p className="mt-2 text-sm/normal md:text-base/normal dark:text-[var(--textColorLight)] text-[var(--textColorLight)] text-center italic ">
+            Your Next Full Stack Problem Solver
           </p>
         </Column>
 

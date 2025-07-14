@@ -8,10 +8,12 @@ const experiences: IExperienceItem[] = [
     isCurrentJob: true,
     location: "Florida, USA",
     description: [
-      "Collaborated within Agile teams to design and implement solutions that improved delivery speed by 20% while fostering stronger crossteam collaboration.",
-      "Architected and delivered 20+ Spring Boot microservices supporting millions of daily transactions with 99.99% uptime, ensuring system reliability and scalability.",
-      "Designed microservices with REST and GraphQL APIs, optimizing payload handling and reducing average response sizes by 45%.",
-      "Engineered asynchronous data pipelines using RabbitMQ, boosting peak throughput by 40% and cutting queue latency by 60%"
+      "Developed full-stack web applications using Next.js, TypeScript, JavaScript, focusing on responsive UI, reusable components, & dynamic routing.",
+      "Integrated OpenAI and other AI/ML APIs to develop intelligent platform features similar to cursor.ai, including automated code completion,natural language query processing, and data insight generation.",
+      "Implemented custom AI workflows to automate routine developer tasks such as code review, documentation generation, and unit test creationusing LLM-based automation tools",
+      "Engineered event-driven, asynchronous workflows with Apache Kafka, enabling high-throughput, and resilient backend communication.",
+      " Collaborated with cross-functional teams to deploy AI-enabled modules on AWS Lambda and Databricks Jobs, improving model inference efficiency and system scalability",
+      "Optimized observability by engineering CloudWatch dashboards, custom metrics, and automated alerts, accelerating diagnostics.",
     ],
   },
   {
@@ -22,12 +24,13 @@ const experiences: IExperienceItem[] = [
     isCurrentJob: false,
     location: "Hyderabad, India",
     description: [
-      "Developed and maintained scalable web applications using React, Next.js, Vue.js, and Node.js in agile sprint cycles.",
-      "Worked on e-commerce platforms leveraging Salesforce Commerce Cloud (SFCC) to enhance storefront functionality and optimize checkout experiences.",
-      "Built dynamic, responsive user interfaces with Tailwind CSS and integrated RESTful APIs to deliver seamless user interactions.",
-      "Collaborated with cross-functional teams including designers, QA engineers, and product managers to ensure feature completeness and UI/UX alignment.",
-      "Contributed to AI-powered modules by integrating NLP and image classification APIs for intelligent feature enhancements.",
-      "Followed clean code practices, conducted peer code reviews, and participated in performance tuning and debugging in production environments.",
+      "Designed and launched 2+ highly reliable web applications using React and Node.js, integrating responsive design that reached 10,000+ end users.",
+      "Implemented server-side render with Pug & client-side render with JSX in a Split wise-like app project, deliver on-time & earning promotion",
+      "Built a full-stack food delivery and expense-sharing application, optimizing backend efficiency with Node.js and enhancing front-end interactions with React.js, reducing transaction processing times by 30%.",
+      "Engineered robust server-side logic with Node.js and Express, integrating middleware solutions for REST API development to support scalable feature deployment.",
+      "Built no-code admin dashboards using React.js (Next.js) and Tailwind CSS, improving performance and user adoption.",
+      "Mentored two interns in front-end development under Agile practices, promoting collaboration and achieving 100% on-time project delivery",
+      "Improved customer engagement by 20% and reduced cart abandonment by 15% by enhancing UI/UX features of an e-commerce platform using Vue.js, JavaScript, and CSS3",
     ],
   },
   {
@@ -38,10 +41,10 @@ const experiences: IExperienceItem[] = [
     isCurrentJob: false,
     location: "Remote",
     description: [
-    "Spearheaded quality engineering by increasing automated test coverage to 94% using JUnit, REST Assured, and Pact contract testing, which reduced post-release defects by 38% and improved release confidence.",
-    "Automated provisioning of multi-environment AWS stacks with Terraform and Ansible, cutting environment setup time from weeks to hours and ensuring consistency across dev, test, and production.",
-    "Designed and implemented serverless Lambda functions in Node.js, improving scalability, lowering latency, and optimizing cloud cost efficiency for event-driven workloads.",
-    "Built responsive web interfaces with HTML5, JavaScript, Angular, Bootstrap, Vue.js, and React.js, delivering seamless cross-device experiences and improving end-user engagement."
+    "Developed responsive web applications using Angular, Vue.js, React.js, HTML5, and CSS3, ensuring cross-device and cross-browser compatibility.",
+    "Built and maintained RESTful APIsin Node.js and Java for third-party integrations, reducing integration timelines by 50%",
+    "Applied object-oriented programming (C#) to implement modular backend services and solve computational problems efficiently.",
+    "Contributed to interactive dashboards and data visualization projects using HTML, & frontend frameworks, improving usability & client insights."
     ],
   },
 ];
