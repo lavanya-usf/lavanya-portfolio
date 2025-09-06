@@ -69,6 +69,16 @@ const skills: ISkillListItem[] = [
         level: SkillLevel.Expert,
         icon: "/skills/express.svg",
       },
+      {
+        title: "Java",
+        level: SkillLevel.Expert,
+        icon: "/skills/java.png",
+      },
+       {
+        title: "Spring Boot",
+        level: SkillLevel.Expert,
+        icon: "/skills/spring-boot.svg",
+      },
     ],
   },
   {
